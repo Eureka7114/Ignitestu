@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+
+wrongbook.db
+uploads/
+
+.env
+.venv/
+venv/
+
+*.zip
